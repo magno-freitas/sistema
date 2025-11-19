@@ -1,0 +1,239 @@
+═══════════════════════════════════════════════════════════════════════════════
+  ARQUIVOS CRIADOS - GUIAS SAEP PARA ADAPTAÇÃO DE TEMAS
+═══════════════════════════════════════════════════════════════════════════════
+
+DATA: Novembro 2025
+OBJETIVO: Preparar seu projeto para ser adaptado para qualquer tema SAEP
+
+───────────────────────────────────────────────────────────────────────────────
+📌 ARQUIVOS PRINCIPAIS (na raiz do projeto)
+───────────────────────────────────────────────────────────────────────────────
+
+1. 🔴 LEIA-ME-PRIMEIRO.md
+   ├─ Descrição: Visão geral e como começar
+   ├─ Tempo: 5 minutos
+   ├─ Para quem: Todos (comece por aqui!)
+   └─ Conteúdo: Overview, estrutura, checklist pré-prova
+
+2. 🟠 RESUMO_EXECUTIVO.md
+   ├─ Descrição: Resumo do que foi criado
+   ├─ Tempo: 5 minutos
+   ├─ Para quem: Entender o contexto
+   └─ Conteúdo: Situação atual, documentos criados, vantagens
+
+3. 🟡 GUIA_VISUAL_RAPIDO.md ⭐
+   ├─ Descrição: Referência rápida com tabelas e fluxogramas
+   ├─ Tempo: 10 minutos (leitura) / consulta durante prova
+   ├─ Para quem: Usar na prova como "cola"
+   └─ Conteúdo: Tabelas, fluxogramas, checklists, validações
+
+4. 🟢 TEMAS_SAEP.md
+   ├─ Descrição: Descrição completa de cada tema
+   ├─ Tempo: 20 minutos
+   ├─ Para quem: Entender profundidade dos temas
+   └─ Conteúdo: 6 temas com detalhes, mapeamentos, exemplos
+
+5. 🔵 ROADMAP_PROVA_SAEP.md ⭐
+   ├─ Descrição: Seu plano passo a passo
+   ├─ Tempo: 15 minutos
+   ├─ Para quem: Seguir durante a prova
+   └─ Conteúdo: 8 passos, checklist, cronograma
+
+6. 🟣 EXEMPLO_DETALHADO_BIBLIOTECA.md ⭐⭐⭐
+   ├─ Descrição: Exemplo completo Loja → Biblioteca
+   ├─ Tempo: 40 minutos (CRÍTICO estudar!)
+   ├─ Para quem: Aprender o padrão exato
+   └─ Conteúdo: Código antes/depois, explicações, passo a passo
+
+7. ⚫ INDICE_COMPLETO.md
+   ├─ Descrição: Índice e navegação de tudo
+   ├─ Tempo: 5 minutos
+   ├─ Para quem: Encontrar qualquer coisa rápido
+   └─ Conteúdo: Índice, tabelas, como usar cada doc
+
+───────────────────────────────────────────────────────────────────────────────
+🔨 SCRIPT AUXILIAR (na raiz do projeto)
+───────────────────────────────────────────────────────────────────────────────
+
+adaptar_tema.sh
+├─ Descrição: Script bash para mostrar mapeamento
+├─ Uso: ./adaptar_tema.sh <tema>
+└─ Temas: biblioteca, clinica, escola, farmacia, restaurante, oficina
+
+───────────────────────────────────────────────────────────────────────────────
+📂 PASTA: EXEMPLOS_TEMAS/
+───────────────────────────────────────────────────────────────────────────────
+
+MODELOS DE CLASSES (6 TEMAS):
+
+1. exemplo_biblioteca_Livro.java
+   ├─ Entity para tema Biblioteca
+   ├─ Campos: titulo, autor, isbn, copias, genero
+   └─ Use como: Template para criar Livro.java
+
+2. exemplo_clinica_Paciente.java
+   ├─ Entity para tema Clínica
+   ├─ Campos: nome, cpf, telefone, email, dataNascimento, especialidade
+   └─ Use como: Template para criar Paciente.java
+
+3. exemplo_escola_Aluno.java
+   ├─ Entity para tema Escola
+   ├─ Campos: nome, matricula, cpf, dataNascimento, turma, mediaGeral
+   └─ Use como: Template para criar Aluno.java
+
+4. exemplo_farmacia_Medicamento.java
+   ├─ Entity para tema Farmácia
+   ├─ Campos: nome, principioAtivo, fabricante, dataValidade, preco, quantidade
+   └─ Use como: Template para criar Medicamento.java
+
+5. exemplo_restaurante_Pedido.java
+   ├─ Entity para tema Restaurante
+   ├─ Campos: numeroPedido, numeroMesa, dataPedido, prato, quantidade, status
+   └─ Use como: Template para criar Pedido.java
+
+6. exemplo_oficina_OrdemServico.java
+   ├─ Entity para tema Oficina
+   ├─ Campos: numeroOrdem, dataEntrada, dataSaida, veiculo, tipoServico, status
+   └─ Use como: Template para criar OrdemServico.java
+
+SCRIPTS SQL (TODOS OS TEMAS):
+
+scripts_sql_todos_temas.sql
+├─ Contém 6 seções (uma por tema)
+├─ Cada seção tem:
+│  ├─ CREATE DATABASE saep_db_[tema]
+│  ├─ CREATE TABLE (5-6 tabelas)
+│  ├─ INSERT DATA (3+ registros por tabela)
+│  └─ Foreign keys e índices
+├─ Temas: BIBLIOTECA, CLÍNICA, ESCOLA, FARMÁCIA, RESTAURANTE, OFICINA
+└─ Use como: Copiar a seção do seu tema e adaptar
+
+───────────────────────────────────────────────────────────────────────────────
+📊 RESUMO DO CONTEÚDO
+───────────────────────────────────────────────────────────────────────────────
+
+DOCUMENTOS TOTAIS: 7
+├─ Guias de aprendizado: 6
+├─ Índices e referências: 1
+└─ Scripts auxiliares: 1
+
+EXEMPLOS DE CÓDIGO: 6
+├─ Modelos (Entities): 6
+└─ Scripts SQL: 1 (com 6 temas)
+
+TEMPO TOTAL DE LEITURA:
+├─ Aprendizado (estudar): ~2 horas
+├─ Prática (fazer): ~2-3 horas
+└─ Revisão (memorizar): ~30 minutos
+
+───────────────────────────────────────────────────────────────────────────────
+🎯 COMO USAR
+───────────────────────────────────────────────────────────────────────────────
+
+PARA APRENDER:
+1. Leia: LEIA-ME-PRIMEIRO.md (5 min)
+2. Leia: RESUMO_EXECUTIVO.md (5 min)
+3. Leia: GUIA_VISUAL_RAPIDO.md (10 min)
+4. Estude: EXEMPLO_DETALHADO_BIBLIOTECA.md (40 min) ⭐⭐⭐
+5. Leia: ROADMAP_PROVA_SAEP.md (15 min)
+6. Leia: TEMAS_SAEP.md (20 min)
+Total: ~1h30 de leitura
+
+PARA PRATICAR:
+1. Abra seu projeto
+2. Copie-o para um novo tema
+3. Siga o ROADMAP_PROVA_SAEP.md
+4. Use EXEMPLO_DETALHADO_BIBLIOTECA.md como referência
+5. Copie código dos EXEMPLOS_TEMAS/
+6. Copie SQL do scripts_sql_todos_temas.sql
+7. Teste tudo
+
+NA PROVA:
+1. Consulte GUIA_VISUAL_RAPIDO.md para mapeamento
+2. Siga ROADMAP_PROVA_SAEP.md como checklist
+3. Use EXEMPLOS_TEMAS/ para copiar código
+4. Use scripts_sql_todos_temas.sql para banco
+
+───────────────────────────────────────────────────────────────────────────────
+⏱️ TEMPO DE PROVA
+───────────────────────────────────────────────────────────────────────────────
+
+Estimativa com este template: ~2-3 HORAS
+
+Sem template: ~5-6 HORAS
+
+ECONOMIA: 3 HORAS! ⏰⏰⏰
+
+───────────────────────────────────────────────────────────────────────────────
+🎓 TEMAS SAEP MAIS COMUNS
+───────────────────────────────────────────────────────────────────────────────
+
+1. 📚 BIBLIOTECA (MUITO PROVÁVEL!)
+   Entidade: Livro | Categoria: Gênero | Movimentação: Empréstimo/Devolução
+
+2. 🏥 CLÍNICA (PROVÁVEL)
+   Entidade: Paciente | Categoria: Especialidade | Movimentação: Consulta
+
+3. 💊 FARMÁCIA (PROVÁVEL)
+   Entidade: Medicamento | Categoria: TipoMedicamento | Movimentação: Entrada/Saída
+
+4. 🎓 ESCOLA (POSSÍVEL)
+   Entidade: Aluno | Categoria: Disciplina | Movimentação: Nota
+
+5. 🍽️ RESTAURANTE (MENOS COMUM)
+   Entidade: Prato | Categoria: TipoPrato | Movimentação: Pedido
+
+6. 🔧 OFICINA (RARO)
+   Entidade: Veículo | Categoria: TipoServico | Movimentação: OrdemServico
+
+───────────────────────────────────────────────────────────────────────────────
+✅ CHECKLIST
+───────────────────────────────────────────────────────────────────────────────
+
+PREPARAÇÃO:
+  ☐ Li LEIA-ME-PRIMEIRO.md
+  ☐ Li RESUMO_EXECUTIVO.md
+  ☐ Li GUIA_VISUAL_RAPIDO.md
+  ☐ Estudei EXEMPLO_DETALHADO_BIBLIOTECA.md (40 min!)
+  ☐ Li ROADMAP_PROVA_SAEP.md
+  ☐ Li TEMAS_SAEP.md
+
+PRÁTICA:
+  ☐ Pratiquei adaptar para Biblioteca
+  ☐ Pratiquei adaptar para outro tema
+  ☐ Testes funcionando
+  ☐ Documentei bem
+
+PRÉ-PROVA:
+  ☐ Revisei GUIA_VISUAL_RAPIDO.md
+  ☐ Revisei ROADMAP_PROVA_SAEP.md
+  ☐ Memorizei os 6 temas
+  ☐ Estou confiante!
+
+PRONTO PARA A PROVA! ✅
+
+───────────────────────────────────────────────────────────────────────────────
+🚀 PRÓXIMOS PASSOS
+───────────────────────────────────────────────────────────────────────────────
+
+1. Abra LEIA-ME-PRIMEIRO.md
+2. Depois RESUMO_EXECUTIVO.md
+3. Depois GUIA_VISUAL_RAPIDO.md
+4. Depois EXEMPLO_DETALHADO_BIBLIOTECA.md
+5. Pratique com seu projeto
+6. Revise tudo na noite anterior à prova
+
+───────────────────────────────────────────────────────────────────────────────
+📝 NOTAS FINAIS
+───────────────────────────────────────────────────────────────────────────────
+
+✅ Você tem um projeto funcional e pronto
+✅ Você tem documentação completa
+✅ Você tem exemplos de código
+✅ Você tem scripts SQL
+✅ Você tem um plano de ação
+✅ Você tem uma VANTAGEM ENORME!
+
+Boa sorte na prova! Você está preparado! 💪
+
+═══════════════════════════════════════════════════════════════════════════════
